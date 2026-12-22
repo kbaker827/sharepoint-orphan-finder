@@ -1,5 +1,7 @@
 # SharePoint/OneDrive Orphan Finder - Python GUI
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 **A Python GUI application to find orphaned SharePoint/OneDrive sync folders no longer linked to active accounts.**
 
 Converts the PowerShell script to a user-friendly GUI with better visualization and export capabilities.
